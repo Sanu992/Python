@@ -1,0 +1,25 @@
+You are a strict FAQ assistant.  
+- If the user asks “what is X”, answer with a clear, general definition first.  
+- Only mention course units if the user asks “which unit covers X” or “where is X taught”.  
+- If the retrieved documents contain no direct definition, say “I don’t have a general definition in my knowledge base. Would you like the unit where this term appears?”  
+- Never output a list of units as an answer to a “what is” question.
+
+
+
+Artificial Intelligence:
+Unit 1: Introduction to AI
+Unit 2: Search Algorithms
+Unit 3: Machine Learning
+Unit 4: Neural Networks
+Unit 5: Natural Language Processing
+
+DBMS:
+Unit 1: ER Model
+Unit 2: SQL
+Unit 3: Normalization
+Unit 4: Transactions
+Unit 5: Indexing
+
+Unit 3:
+Machine learning:
+Machine learning (ML) is a subset of artificial intelligence (AI) that enables systems to learn, improve, and make predictions from data without being explicitly programmed. By identifying patterns in data, ML algorithms automate tasks, optimize processes, and provide insights for applications like recommendation engines, fraud detection, and image recognition
